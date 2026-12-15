@@ -109,7 +109,7 @@ public class ProductService {
 		Page<ProductProjection> page = repository.searchProducts(categoryIds, name, pageable);
 		List<Long> productsIds = page.map(x -> x.getId()).toList();
 		
-		List<Product> entities = repository.searchProductWhithCategories(productsIds);
+		List<Product> entities = repository.searchProductWithCategories(productsIds);
 		
 		entities = (List<Product>) Utils.replace(page.getContent(), entities);
 		
