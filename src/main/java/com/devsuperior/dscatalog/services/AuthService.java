@@ -53,4 +53,5 @@ public class AuthService {
 
         emailService.sendEmail(body.getEmail(),"Recuperação de senha", text);
     }
+
 }
